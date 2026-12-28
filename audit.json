@@ -1,0 +1,11 @@
+{
+  "scope": "Arithmetic over slider positions only",
+  "combinations": 17020881,
+  "display_counts": {
+    "280.00": 11493599,
+    "280.01": 5527282
+  },
+  "minimum": 280.00020714693153,
+  "maximum": 280.00897636703377,
+  "default": 280.00257330344596
+}
